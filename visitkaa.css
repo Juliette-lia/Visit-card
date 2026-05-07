@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(208, 198, 179);
+}
+.main{
+    display: inline;
+}
+.navigation > li{
+display: inline;
+} 
+.logo{
+    width: 200px;
+}
+.cont{width: 70%;
+    margin: 0 auto;}
+.main > h1{
+    font-size: 35px; 
+    color: rgb(117, 101, 84);
+}
+.main > h2{
+    font-size: 60px;
+    color: rgb(121, 107, 70);
+}
+.main > h3{
+    font-size: 85px;
+    color: rgb(112, 93, 47);
+}
+.screen{
+     float: right;
+     margin-right: 60px;
+}
+.work > h1{
+    color: rgb(89, 77, 62);
+    text-align: center;
+    font-size: 43px;
+}
+.work{margin-top: 400px;}
+.cut{
+width: 300px;
+}
+.textt{
+    color: rgb(113, 102, 76);
+}
+.portfolio-card{
+    display: inline-block;
+    margin-right: 285px;
+}
+.aboutme{
+    padding: 200px 50px;
+    background-color:rgb(220, 209, 195)
+}
+.titles{
+    width: 50%;
+    margin: 0 auto;
+    color: rgb(74, 55, 25);
+}
+.imgangel{
+    width: 450px;
+    float: right;
+}
+.end{
+    text-align: center;
+    color: rgb(53, 35, 14);
+}
